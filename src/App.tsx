@@ -11,6 +11,7 @@ export default function App() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   useEffect(() => {
+    document.title = "Sharif Uddin";
     if (isDarkMode) {
       document.documentElement.classList.remove('light');
     } else {
@@ -70,7 +71,7 @@ export default function App() {
           className="font-bold text-2xl tracking-tighter cursor-pointer"
           onClick={() => scrollToSection('home')}
         >
-          SHARIF<span className="text-[var(--accent)]">.</span>
+          SHARIF UDDIN<span className="text-[var(--accent)]">.</span>
         </motion.div>
         
         <div className="hidden md:flex gap-10 items-center glass px-6 py-3 rounded-2xl border-white/5">
@@ -129,16 +130,16 @@ export default function App() {
 
       {/* Main Content */}
       <main className="relative z-10">
-        <section id="home" className="min-h-screen flex items-center">
+        <section id="home">
           <HomeScreen onNavigate={(id) => scrollToSection(id as string)} />
         </section>
-        <section id="about" className="min-h-screen flex items-center bg-white/[0.02]">
+        <section id="about" className="bg-white/[0.02]">
           <AboutScreen />
         </section>
-        <section id="projects" className="min-h-screen flex items-center">
+        <section id="projects">
           <ProjectsScreen />
         </section>
-        <section id="contact" className="min-h-screen flex items-center bg-white/[0.02]">
+        <section id="contact" className="bg-white/[0.02]">
           <ContactScreen />
         </section>
       </main>

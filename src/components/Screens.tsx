@@ -6,9 +6,9 @@ import { Project, Skill } from '../types';
 // --- HOME SCREEN ---
 export const HomeScreen = ({ onNavigate }: { onNavigate: (screen: any) => void }) => (
   <motion.div 
-    initial={{ opacity: 0, y: 30 }}
+    initial={{ opacity: 0, y: 20 }}
     whileInView={{ opacity: 1, y: 0 }}
-    viewport={{ once: true, amount: 0.3 }}
+    viewport={{ once: true, amount: 0.1 }}
     transition={{ duration: 0.8 }}
     className="min-h-screen flex flex-col justify-center px-6 md:px-20 pt-32 pb-32"
   >
@@ -88,9 +88,9 @@ export const HomeScreen = ({ onNavigate }: { onNavigate: (screen: any) => void }
 export const AboutScreen = () => {
   return (
     <motion.div 
-      initial={{ opacity: 0, y: 30 }}
+      initial={{ opacity: 0, y: 20 }}
       whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, amount: 0.3 }}
+      viewport={{ once: true, amount: 0.1 }}
       transition={{ duration: 0.8 }}
       className="px-6 md:px-20 py-32 max-w-7xl mx-auto min-h-screen flex items-center"
     >
@@ -126,6 +126,34 @@ export const AboutScreen = () => {
         </div>
 
         <div className="lg:col-span-5 space-y-12">
+          <div className="glass p-10 rounded-[2.5rem] space-y-8">
+            <h3 className="text-2xl font-display font-bold mb-6">Personal Details</h3>
+            <div className="grid grid-cols-1 gap-6">
+              <div>
+                <p className="text-[10px] font-mono uppercase tracking-widest opacity-40 mb-1">Full Name</p>
+                <p className="text-lg font-medium">Sharif Uddin</p>
+              </div>
+              <div className="grid grid-cols-2 gap-4">
+                <div>
+                  <p className="text-[10px] font-mono uppercase tracking-widest opacity-40 mb-1">Date of Birth</p>
+                  <p className="text-lg font-medium">March 20, 2004</p>
+                </div>
+                <div>
+                  <p className="text-[10px] font-mono uppercase tracking-widest opacity-40 mb-1">Birthplace</p>
+                  <p className="text-lg font-medium">Sherpur, BD</p>
+                </div>
+              </div>
+              <div>
+                <p className="text-[10px] font-mono uppercase tracking-widest opacity-40 mb-1">Father's Name</p>
+                <p className="text-lg font-medium">Md. Abdul Majid</p>
+              </div>
+              <div>
+                <p className="text-[10px] font-mono uppercase tracking-widest opacity-40 mb-1">Mother's Name</p>
+                <p className="text-lg font-medium">Mst. Rani Begum</p>
+              </div>
+            </div>
+          </div>
+
           <motion.button
             whileHover={{ y: -5 }}
             whileTap={{ scale: 0.98 }}
@@ -355,9 +383,9 @@ export const ContactScreen = () => {
 
   return (
     <motion.div 
-      initial={{ opacity: 0, y: 30 }}
+      initial={{ opacity: 0, y: 20 }}
       whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, amount: 0.3 }}
+      viewport={{ once: true, amount: 0.1 }}
       transition={{ duration: 0.8 }}
       className="min-h-screen flex flex-col justify-center px-6 md:px-20 py-32 max-w-7xl mx-auto"
     >
